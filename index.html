@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Student Support AI</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="app">
+
+  <!-- HEADER -->
+  <div class="header">
+    <div class="profile">
+      <img src="assets/bot-avatar.png" class="avatar">
+      <div>
+        <div class="name">Support AI </div>
+        <div class="status">● Online</div>
+      </div>
+    </div>
+
+    <!-- ✅ FIXED language values -->
+    <select id="lang">
+      <option value="en">EN</option>
+      <option value="hi">HI</option>
+      <option value="kn">KN</option>
+    </select>
+  </div>
+
+  <!-- CHAT AREA -->
+  <div id="chat"></div>
+
+  <!-- INPUT -->
+  <div class="input-area">
+    <!-- ✅ CONNECTED MIC -->
+    <button class="mic" onclick="startVoice()">Speak</button>
+
+    <input id="msg" type="text" placeholder="Share your feelings...">
+
+    <!-- ✅ CONNECTED SEND -->
+    <button class="send" onclick="send()">➤</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
